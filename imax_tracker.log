@@ -1,0 +1,429 @@
+2026-03-23 23:36:30 [INFO] ============================================================
+2026-03-23 23:36:30 [INFO] IMAX Tracker started
+2026-03-23 23:36:30 [INFO]   Target: PVR Nexus (Formerly Forum), Koramangala
+2026-03-23 23:36:30 [INFO]   Entity ID: 1022297
+2026-03-23 23:36:30 [INFO]   Date: 2026-03-27
+2026-03-23 23:36:30 [INFO]   URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:36:30 [INFO]   Content ID: 200953
+2026-03-23 23:36:30 [INFO]   Format group: etarl9n_zj
+2026-03-23 23:36:30 [INFO]   Session key: etarl9n_zj2026-03-27
+2026-03-23 23:36:30 [INFO]   Check interval: 60s
+2026-03-23 23:36:30 [INFO]   Log file: /Users/suryaprakashpalanisamy/imax_tracker.log
+2026-03-23 23:36:30 [INFO] ============================================================
+2026-03-23 23:36:30 [INFO] --- Check #1 ---
+2026-03-23 23:36:30 [DEBUG] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:36:31 [INFO] HTTP 200 | 324315 bytes | 763ms
+2026-03-23 23:36:31 [DEBUG] __NEXT_DATA__ JSON size: 240254 chars
+2026-03-23 23:36:31 [DEBUG] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:36:31 [INFO] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:36:31 [DEBUG]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:36:31 [DEBUG] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:36:31 [DEBUG] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:36:31 [DEBUG] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:36:31 [INFO] 8 cinemas | Formats across all cinemas: ['4DX-2D']
+2026-03-23 23:36:31 [INFO] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:36:31 [INFO]   No IMAX at any cinema for Friday yet
+2026-03-23 23:37:31 [INFO] --- Check #2 ---
+2026-03-23 23:37:31 [DEBUG] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:37:32 [INFO] HTTP 200 | 324315 bytes | 913ms
+2026-03-23 23:37:32 [DEBUG] __NEXT_DATA__ JSON size: 240254 chars
+2026-03-23 23:37:32 [DEBUG] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:37:32 [INFO] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:37:32 [DEBUG]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:37:32 [DEBUG] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:37:32 [DEBUG] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:37:32 [DEBUG] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:37:32 [INFO] 8 cinemas | Formats across all cinemas: ['4DX-2D']
+2026-03-23 23:37:32 [INFO] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:37:32 [INFO]   No IMAX at any cinema for Friday yet
+2026-03-23 23:38:32 [INFO] --- Check #3 ---
+2026-03-23 23:38:32 [DEBUG] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:38:33 [INFO] HTTP 200 | 324307 bytes | 499ms
+2026-03-23 23:38:33 [DEBUG] __NEXT_DATA__ JSON size: 240246 chars
+2026-03-23 23:38:33 [DEBUG] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:38:33 [INFO] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:38:33 [DEBUG]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:38:33 [DEBUG] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:38:33 [DEBUG] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:38:33 [DEBUG] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:38:33 [INFO] 8 cinemas | Formats across all cinemas: ['4DX-2D']
+2026-03-23 23:38:33 [INFO] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:38:33 [INFO]   No IMAX at any cinema for Friday yet
+2026-03-23 23:39:33 [INFO] --- Check #4 ---
+2026-03-23 23:39:33 [DEBUG] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:39:33 [INFO] HTTP 200 | 324307 bytes | 284ms
+2026-03-23 23:39:33 [DEBUG] __NEXT_DATA__ JSON size: 240246 chars
+2026-03-23 23:39:33 [DEBUG] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:39:33 [INFO] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:39:33 [DEBUG]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:39:33 [DEBUG] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:39:33 [DEBUG] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:39:33 [DEBUG] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:39:33 [INFO] 8 cinemas | Formats across all cinemas: ['4DX-2D']
+2026-03-23 23:39:33 [INFO] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:39:33 [INFO]   No IMAX at any cinema for Friday yet
+2026-03-23 23:40:30 [INFO] Stopped by user (Ctrl+C)
+2026-03-23 23:40:30 [INFO] Tracker ran 4 checks. Exiting.
+2026-03-23 23:40:36 [INFO] ============================================================
+2026-03-23 23:40:36 [INFO] IMAX Tracker started
+2026-03-23 23:40:36 [INFO]   Target: PVR Nexus (Formerly Forum), Koramangala
+2026-03-23 23:40:36 [INFO]   Entity ID: 1022297
+2026-03-23 23:40:36 [INFO]   Dates (by preference):
+2026-03-23 23:40:36 [INFO]     Sunday 2026-03-29
+2026-03-23 23:40:36 [INFO]     Friday 2026-03-27
+2026-03-23 23:40:36 [INFO]   Content ID: 200953
+2026-03-23 23:40:36 [INFO]   Format group: etarl9n_zj
+2026-03-23 23:40:36 [INFO]   Check interval: 60s
+2026-03-23 23:40:36 [INFO]   Log file: /Users/suryaprakashpalanisamy/imax_tracker.log
+2026-03-23 23:40:36 [INFO] ============================================================
+2026-03-23 23:40:36 [INFO] ======================================== Check #1 ========================================
+2026-03-23 23:40:36 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:40:36 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:40:37 [INFO] [Sunday] HTTP 200 | 293409 bytes | 1020ms
+2026-03-23 23:40:37 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:40:37 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:40:37 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:40:37 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:40:37 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:40:37 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:40:37 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:40:37 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:40:37 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:40:37 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:40:39 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:40:39 [INFO] [Friday] HTTP 200 | 324308 bytes | 729ms
+2026-03-23 23:40:39 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240246 chars
+2026-03-23 23:40:39 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:40:39 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:40:39 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:40:39 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:40:39 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:40:39 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:40:39 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:40:39 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:40:39 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:40:39 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:41:39 [INFO] ======================================== Check #2 ========================================
+2026-03-23 23:41:39 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:41:39 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:41:40 [INFO] [Sunday] HTTP 200 | 293408 bytes | 378ms
+2026-03-23 23:41:40 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:41:40 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:41:40 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:41:40 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:41:40 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:41:40 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:41:40 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:41:40 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:41:40 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:41:40 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:41:42 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:41:42 [INFO] [Friday] HTTP 200 | 324306 bytes | 409ms
+2026-03-23 23:41:42 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240246 chars
+2026-03-23 23:41:42 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:41:42 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:41:42 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:41:42 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:41:42 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:41:42 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:41:42 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:41:42 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:41:42 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:41:42 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:42:42 [INFO] ======================================== Check #3 ========================================
+2026-03-23 23:42:42 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:42:42 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:42:43 [INFO] [Sunday] HTTP 200 | 293407 bytes | 339ms
+2026-03-23 23:42:43 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:42:43 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:42:43 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:42:43 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:42:43 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:42:43 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:42:43 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:42:43 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:42:43 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:42:43 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:42:45 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:42:45 [INFO] [Friday] HTTP 200 | 324306 bytes | 257ms
+2026-03-23 23:42:45 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240246 chars
+2026-03-23 23:42:45 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:42:45 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:42:45 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:42:45 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:42:45 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:42:45 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:42:45 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:42:45 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:42:45 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:42:45 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:43:45 [INFO] ======================================== Check #4 ========================================
+2026-03-23 23:43:45 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:43:45 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:43:46 [INFO] [Sunday] HTTP 200 | 293407 bytes | 830ms
+2026-03-23 23:43:46 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:43:46 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:43:46 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:43:46 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:43:46 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:43:46 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:43:46 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:43:46 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:43:46 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:43:46 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:43:48 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:43:48 [INFO] [Friday] HTTP 200 | 324301 bytes | 216ms
+2026-03-23 23:43:48 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:43:48 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:43:48 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:43:48 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:43:48 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:43:48 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:43:48 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:43:48 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:43:48 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:43:48 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:43:48 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:44:48 [INFO] ======================================== Check #5 ========================================
+2026-03-23 23:44:48 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:44:48 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:44:48 [INFO] [Sunday] HTTP 200 | 293407 bytes | 310ms
+2026-03-23 23:44:48 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:44:48 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:44:48 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:44:48 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:44:48 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:44:48 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:44:48 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:44:48 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:44:48 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:44:48 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:44:50 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:44:51 [INFO] [Friday] HTTP 200 | 324302 bytes | 322ms
+2026-03-23 23:44:51 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:44:51 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:44:51 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:44:51 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:44:51 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:44:51 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:44:51 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:44:51 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:44:51 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:44:51 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:44:51 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:45:51 [INFO] ======================================== Check #6 ========================================
+2026-03-23 23:45:51 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:45:51 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:45:51 [INFO] [Sunday] HTTP 200 | 293408 bytes | 660ms
+2026-03-23 23:45:51 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:45:51 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:45:51 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:45:51 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:45:51 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:45:51 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:45:51 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:45:51 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:45:51 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:45:51 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:45:53 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:45:54 [INFO] [Friday] HTTP 200 | 324304 bytes | 1114ms
+2026-03-23 23:45:54 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:45:54 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:45:54 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:45:54 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:45:54 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:45:54 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:45:54 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:45:54 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:45:54 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:45:54 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:45:54 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:46:54 [INFO] ======================================== Check #7 ========================================
+2026-03-23 23:46:54 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:46:54 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:46:56 [INFO] [Sunday] HTTP 200 | 293408 bytes | 1046ms
+2026-03-23 23:46:56 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:46:56 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:46:56 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:46:56 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:46:56 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:46:56 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:46:56 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:46:56 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:46:56 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:46:56 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:46:58 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:46:58 [INFO] [Friday] HTTP 200 | 324303 bytes | 370ms
+2026-03-23 23:46:58 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:46:58 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:46:58 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:46:58 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:46:58 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:46:58 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:46:58 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:46:58 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:46:58 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:46:58 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:46:58 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:47:58 [INFO] ======================================== Check #8 ========================================
+2026-03-23 23:47:58 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:47:58 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:47:59 [INFO] [Sunday] HTTP 200 | 293409 bytes | 708ms
+2026-03-23 23:47:59 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:47:59 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:47:59 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:47:59 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:47:59 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:47:59 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:47:59 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:47:59 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:47:59 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:47:59 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:48:01 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:48:01 [INFO] [Friday] HTTP 200 | 324304 bytes | 746ms
+2026-03-23 23:48:01 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:48:01 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:48:01 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:48:01 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:48:01 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:48:01 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:48:01 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:48:01 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:48:01 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:48:01 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:48:01 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:49:01 [INFO] ======================================== Check #9 ========================================
+2026-03-23 23:49:01 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:49:01 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:49:02 [INFO] [Sunday] HTTP 200 | 293408 bytes | 872ms
+2026-03-23 23:49:02 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:49:02 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:49:02 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:49:02 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:49:02 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:49:02 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:49:02 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:49:02 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:49:02 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:49:02 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:49:04 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:49:05 [INFO] [Friday] HTTP 200 | 324303 bytes | 389ms
+2026-03-23 23:49:05 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:49:05 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:49:05 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:49:05 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:49:05 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:49:05 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:49:05 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:49:05 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:49:05 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:49:05 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:49:05 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:50:05 [INFO] ======================================== Check #10 ========================================
+2026-03-23 23:50:05 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:50:05 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:50:05 [INFO] [Sunday] HTTP 200 | 293408 bytes | 385ms
+2026-03-23 23:50:05 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:50:05 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:50:05 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:50:05 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:50:05 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:50:05 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:50:05 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:50:05 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:50:05 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:50:05 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:50:07 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:50:08 [INFO] [Friday] HTTP 200 | 324304 bytes | 823ms
+2026-03-23 23:50:08 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:50:08 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:50:08 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:50:08 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:50:08 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:50:08 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:50:08 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:50:08 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:50:08 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:50:08 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:50:08 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:51:08 [INFO] ======================================== Check #11 ========================================
+2026-03-23 23:51:08 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:51:08 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:51:08 [INFO] [Sunday] HTTP 200 | 293407 bytes | 310ms
+2026-03-23 23:51:08 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:51:08 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:51:08 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:51:08 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:51:08 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:51:08 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:51:08 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:51:08 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:51:08 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:51:08 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:51:10 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:51:11 [INFO] [Friday] HTTP 200 | 324304 bytes | 629ms
+2026-03-23 23:51:11 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:51:11 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:51:11 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:51:11 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:51:11 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:51:11 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:51:11 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:51:11 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:51:11 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:51:11 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:51:11 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:52:11 [INFO] ======================================== Check #12 ========================================
+2026-03-23 23:52:11 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:52:11 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:52:12 [INFO] [Sunday] HTTP 200 | 293408 bytes | 778ms
+2026-03-23 23:52:12 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:52:12 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:52:12 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:52:12 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:52:12 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:52:12 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:52:12 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:52:12 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:52:12 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:52:12 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:52:14 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:52:14 [INFO] [Friday] HTTP 200 | 324302 bytes | 620ms
+2026-03-23 23:52:14 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:52:14 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:52:14 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:52:14 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:52:14 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:52:14 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:52:14 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:52:14 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:52:14 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:52:14 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:52:14 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:53:14 [INFO] ======================================== Check #13 ========================================
+2026-03-23 23:53:14 [INFO] Checking 2 date(s): Sunday (2026-03-29), Friday (2026-03-27)
+2026-03-23 23:53:14 [DEBUG] [Sunday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-29
+2026-03-23 23:53:15 [INFO] [Sunday] HTTP 200 | 293408 bytes | 751ms
+2026-03-23 23:53:15 [DEBUG] [Sunday] __NEXT_DATA__ JSON size: 212988 chars
+2026-03-23 23:53:15 [DEBUG] [Sunday 2026-03-29] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:53:15 [INFO] [Sunday 2026-03-29] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:53:15 [DEBUG] [Sunday 2026-03-29]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:53:15 [DEBUG] [Sunday 2026-03-29] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:53:15 [DEBUG] [Sunday 2026-03-29] Available session keys: ['etarl9n_zj2026-03-29']
+2026-03-23 23:53:15 [DEBUG] [Sunday 2026-03-29] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:53:15 [INFO] [Sunday 2026-03-29] 7 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:53:15 [INFO] [Sunday 2026-03-29] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:53:15 [INFO] [Sunday 2026-03-29]   No IMAX at any cinema yet
+2026-03-23 23:53:17 [DEBUG] [Friday] Requesting URL: https://www.district.in/movies/project-hail-mary-movie-tickets-in-bengaluru-MV200953?frmtid=etarl9n_zj&fromdate=2026-03-27
+2026-03-23 23:53:18 [INFO] [Friday] HTTP 200 | 324303 bytes | 781ms
+2026-03-23 23:53:18 [DEBUG] [Friday] __NEXT_DATA__ JSON size: 240242 chars
+2026-03-23 23:53:18 [DEBUG] [Friday 2026-03-27] Movie: Project Hail Mary (ID: 200953)
+2026-03-23 23:53:18 [INFO] [Friday 2026-03-27] Movie 'Project Hail Mary' has 1 format group(s)
+2026-03-23 23:53:18 [DEBUG] [Friday 2026-03-27]   Format group: id=eTaRL9n_zJ lang=English sessions=40
+2026-03-23 23:53:18 [DEBUG] [Friday 2026-03-27] Format group 'etarl9n_zj' found: 40 sessions
+2026-03-23 23:53:18 [DEBUG] [Friday 2026-03-27] Available session keys: ['etarl9n_zj2026-03-27']
+2026-03-23 23:53:18 [DEBUG] [Friday 2026-03-27] Available show dates: ['2026-03-26', '2026-03-27', '2026-03-28', '2026-03-29']
+2026-03-23 23:53:18 [INFO] [Friday 2026-03-27] 8 cinemas | Formats across all: ['4DX-2D']
+2026-03-23 23:53:18 [INFO] [Friday 2026-03-27] Koramangala (1022297): ['4DX-2D']
+2026-03-23 23:53:18 [INFO] [Friday 2026-03-27]   No IMAX at any cinema yet
+2026-03-23 23:53:18 [INFO] No IMAX at Koramangala yet. Still watching: Sunday (2026-03-29), Friday (2026-03-27)
